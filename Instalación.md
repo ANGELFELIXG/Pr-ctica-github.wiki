@@ -1,0 +1,1 @@
+Aquí explico como funcióna el proyecto 
